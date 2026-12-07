@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anwarali125.github.io/metro-interior-exterior/sitemap.xml
